@@ -292,7 +292,7 @@ It's measured by
 <img src="https://skillicons.dev/icons?i=github"/>
 </a>
 
-<a href="mailto:athulchackoengineer@gmail.com">
+<a href="mailto:athulchacko.engineer@gmail.com">
 <img src="https://skillicons.dev/icons?i=gmail"/>
 </a>
 
